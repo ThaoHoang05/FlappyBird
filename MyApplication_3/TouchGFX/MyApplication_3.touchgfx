@@ -1,0 +1,712 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Start",
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "background",
+            "Width": 240,
+            "Height": 320,
+            "Filename": "background.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "nextScreen",
+            "X": 60,
+            "Y": 188,
+            "Width": 120,
+            "Height": 50,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_PSFS",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "ColorPressed": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 120,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "ColorReleased": {
+                  "Red": 199
+                },
+                "ColorPressed": {
+                  "Red": 227
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "bestScore",
+            "X": 49,
+            "Y": 93,
+            "Width": 131,
+            "Height": 48,
+            "TextId": "__SingleUse_WFV7",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_TKO6",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "changeScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "nextScreen"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionCover",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Skin"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Skin",
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "background",
+            "Width": 240,
+            "Height": 320,
+            "Filename": "background.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "header",
+            "X": 47,
+            "Y": 30,
+            "Width": 146,
+            "Height": 24,
+            "TextId": "__SingleUse_T3Y7",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "RadioButton",
+            "Name": "skinred",
+            "X": 47,
+            "Y": 92,
+            "Width": 24,
+            "Height": 24,
+            "FileNameSelected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_dark.png",
+            "FileNameSelectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_pressed.png",
+            "FileNameUnselected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off.png",
+            "FileNameUnselectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off_pressed.png",
+            "RadioButtonGroup": "radioButtonGroup1",
+            "Preset": "alternate_theme\\presets\\radiobutton\\radio\\small_dark_round_small.json"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "showskinred",
+            "X": 104,
+            "Y": 72,
+            "Width": 55,
+            "Height": 60,
+            "Filename": "redskin.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "RadioButton",
+            "Name": "skinblack",
+            "X": 47,
+            "Y": 160,
+            "Width": 24,
+            "Height": 24,
+            "FileNameSelected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_dark.png",
+            "FileNameSelectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_pressed.png",
+            "FileNameUnselected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off.png",
+            "FileNameUnselectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off_pressed.png",
+            "RadioButtonGroup": "radioButtonGroup1",
+            "Preset": "alternate_theme\\presets\\radiobutton\\radio\\small_dark_round_small.json"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "showskinblack",
+            "X": 104,
+            "Y": 141,
+            "Width": 55,
+            "Height": 60,
+            "Filename": "blackskin.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "next",
+            "X": 70,
+            "Y": 221,
+            "Width": 100,
+            "Height": 50,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_3PLJ",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "ColorPressed": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 100,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "saveSkin",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "next"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "saveSkinSelection"
+            }
+          },
+          {
+            "InteractionName": "changeScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "next"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionCover",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Level"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Level",
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "background",
+            "Width": 240,
+            "Height": 320,
+            "Filename": "background.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "next",
+            "X": 70,
+            "Y": 240,
+            "Width": 100,
+            "Height": 50,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 10,
+                "TextId": "__SingleUse_E1MW",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "ColorPressed": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 100,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "header",
+            "X": 54,
+            "Y": 23,
+            "Width": 132,
+            "Height": 24,
+            "TextId": "__SingleUse_J3ES",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "RadioButton",
+            "Name": "easy",
+            "X": 36,
+            "Y": 68,
+            "Width": 24,
+            "Height": 24,
+            "FileNameSelected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_dark.png",
+            "FileNameSelectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_pressed.png",
+            "FileNameUnselected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off.png",
+            "FileNameUnselectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off_pressed.png",
+            "RadioButtonGroup": "radioButtonGroup1",
+            "Preset": "alternate_theme\\presets\\radiobutton\\radio\\small_dark_round_small.json"
+          },
+          {
+            "Type": "RadioButton",
+            "Name": "normal",
+            "X": 36,
+            "Y": 127,
+            "Width": 24,
+            "Height": 24,
+            "FileNameSelected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_dark.png",
+            "FileNameSelectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_pressed.png",
+            "FileNameUnselected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off.png",
+            "FileNameUnselectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off_pressed.png",
+            "RadioButtonGroup": "radioButtonGroup1",
+            "Preset": "alternate_theme\\presets\\radiobutton\\radio\\small_dark_round_small.json"
+          },
+          {
+            "Type": "RadioButton",
+            "Name": "hard",
+            "X": 36,
+            "Y": 190,
+            "Width": 24,
+            "Height": 24,
+            "FileNameSelected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_dark.png",
+            "FileNameSelectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_on_pressed.png",
+            "FileNameUnselected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off.png",
+            "FileNameUnselectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_small_round_off_pressed.png",
+            "RadioButtonGroup": "radioButtonGroup1",
+            "Preset": "alternate_theme\\presets\\radiobutton\\radio\\small_dark_round_small.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "easyLabel",
+            "X": 85,
+            "Y": 68,
+            "Width": 70,
+            "Height": 24,
+            "TextId": "__SingleUse_EVWQ",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "normalLabel",
+            "X": 85,
+            "Y": 127,
+            "Width": 72,
+            "Height": 24,
+            "TextId": "__SingleUse_RQ6W",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hardLabel",
+            "X": 85,
+            "Y": 190,
+            "Width": 67,
+            "Height": 24,
+            "TextId": "__SingleUse_3IYE",
+            "TextRotation": "0",
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "saveLevel",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "next"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "saveLevel"
+            }
+          },
+          {
+            "InteractionName": "changeScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "next"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionCover",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Main"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Main",
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "background",
+            "Width": 240,
+            "Height": 320,
+            "Filename": "background.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "redskin",
+            "X": 104,
+            "Y": 121,
+            "Width": 32,
+            "Height": 32,
+            "Filename": "redskin.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "blackskin",
+            "X": 104,
+            "Y": 121,
+            "Width": 32,
+            "Height": 32,
+            "Filename": "blackskin.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "cn1",
+            "X": 200,
+            "Y": 146,
+            "Width": 40,
+            "Height": 105,
+            "Filename": "chuongngaixuoi.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "cn3",
+            "X": 150,
+            "Y": 146,
+            "Width": 40,
+            "Height": 105,
+            "Filename": "chuongngaixuoi.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "cn5",
+            "X": 100,
+            "Y": 146,
+            "Width": 40,
+            "Height": 105,
+            "Filename": "chuongngaixuoi.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "Image",
+            "Name": "cn4",
+            "X": 150,
+            "Width": 40,
+            "Height": 105,
+            "RelativeFilename": "chuongngainguoc.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "cn2",
+            "X": 200,
+            "Width": 40,
+            "Height": 105,
+            "RelativeFilename": "chuongngainguoc.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "cn6",
+            "X": 103,
+            "Width": 40,
+            "Height": 105,
+            "RelativeFilename": "chuongngainguoc.png"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "returnStart",
+            "X": 100,
+            "Y": 198,
+            "Width": 40,
+            "Height": 40,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "IconButtonStyle",
+                "IconReleased": "__generated\\icon_theme_images_home_sensor_door_40_40_E8F6FB.svg.png",
+                "IconPressed": "__generated\\icon_theme_images_home_sensor_door_40_40_E8F6FB.svg.png"
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 40,
+                "Height": 40,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "replay",
+            "X": 100,
+            "Y": 146,
+            "Width": 40,
+            "Height": 40,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "IconButtonStyle",
+                "IconReleased": "__generated\\icon_theme_images_navigation_refresh_40_40_E8F6FB.svg.png",
+                "IconPressed": "__generated\\icon_theme_images_navigation_refresh_40_40_E8F6FB.svg.png"
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 40,
+                "Height": 40,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "score",
+            "X": 86,
+            "Y": 57,
+            "Width": 57,
+            "Height": 48,
+            "TextId": "__SingleUse_JJ8I",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_RSX4",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "modeText",
+            "X": 74,
+            "Y": 20,
+            "Width": 92,
+            "Height": 24,
+            "TextId": "__SingleUse_8447",
+            "TextRotation": "0",
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "restart",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "returnStart"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionCover",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Start"
+            }
+          },
+          {
+            "InteractionName": "replay",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "replay"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionCover",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Main"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "MyApplication_3",
+    "Resolution": {
+      "Width": 240,
+      "Height": 320
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "Start",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 240,
+        "Height": 320
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../gcc/Makefile flash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Portrait",
+    "Family": "STM32F4",
+    "SubFamily": "STM32F429/439",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m4",
+    "ProjectFile": "../STM32F429I_DISCO_REV_D01.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "CWRVector",
+      "VectorFonts"
+    ]
+  },
+  "Version": "4.26.1",
+  "CreatedBy": "4.26.1"
+}
